@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="200" viewBox="0 0 630 200" role="img" aria-label="Plant Disease Detection">
+  <title>Plant Disease Detection</title>
+  <defs>
+    <style>
+      @font-face {
+        font-family: 'JetBrains Mono';
+        src: url(data:font/woff2;base64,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) format('woff2');
+        font-weight: 400;
+        font-style: normal;
+      }
+      text {
+        font-family: 'JetBrains Mono', monospace;
+      }
+      
+    .tag { animation: tagPop 12s ease-in-out infinite; }
+    @keyframes tagPop {
+      0%, 100% { opacity: 1; }
+      5% { opacity: 0.2; }
+      22%, 88% { opacity: 1; }
+      95% { opacity: 0.2; }
+    }
+  
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+          animation: none !important;
+          transition: none !important;
+        }
+      }
+    </style>
+  </defs>
+  
+    <rect x="1" y="1" width="628" height="198" rx="14" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
+    <rect x="32" y="28" width="14" height="14" rx="3" fill="#9A0B10"/>
+    <text x="56" y="41" font-size="18" fill="#1E0B0C">Plant Disease Detection</text>
+    <text x="32" y="84" font-size="14" fill="#7A5E5A">Computer vision model classifying plant leaf diseases</text><text x="32" y="106" font-size="14" fill="#7A5E5A">for quick diagnostics.</text>
+    <circle cx="39" cy="163" r="6" fill="#E1141A"/>
+    <text x="54" y="168" font-size="13" fill="#1E0B0C">Python</text>
+    
+      <g class="tag" style="animation-delay:0.60s">
+        <rect x="140" y="150" width="135" height="26" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+        <text x="207.5" y="168" font-size="12" fill="#1E0B0C" text-anchor="middle">Deep Learning</text>
+      </g>
+    
+      <g class="tag" style="animation-delay:0.70s">
+        <rect x="285" y="150" width="36" height="26" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+        <text x="303" y="168" font-size="12" fill="#1E0B0C" text-anchor="middle">CV</text>
+      </g>
+    
+  
+</svg>

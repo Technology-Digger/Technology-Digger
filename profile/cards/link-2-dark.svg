@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="90" viewBox="0 0 300 90" role="img" aria-label="LinkedIn">
+  <title>LinkedIn</title>
+  <defs>
+    <style>
+      @font-face {
+        font-family: 'JetBrains Mono';
+        src: url(data:font/woff2;base64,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) format('woff2');
+        font-weight: 400;
+        font-style: normal;
+      }
+      text {
+        font-family: 'JetBrains Mono', monospace;
+      }
+      
+    .btn { animation: btnPulse 12s ease-in-out infinite; }
+    @keyframes btnPulse {
+      0%, 100% { opacity: 1; }
+      5% { opacity: 0.3; }
+      20%, 88% { opacity: 1; }
+      95% { opacity: 0.3; }
+    }
+  
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+          animation: none !important;
+          transition: none !important;
+        }
+      }
+    </style>
+  </defs>
+  
+    <g class="btn" style="animation-delay:0.15s">
+      <rect x="1" y="1" width="298" height="88" rx="12" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+      <svg x="32" y="29" width="32" height="32" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="#FF5A5E" stroke-width="1.8"/>
+              <path d="M8 11v6M8 7.5v.5M12 17v-6m0 2c0-1.5 1-2.5 2.5-2.5S17 11.5 17 13v4" fill="none" stroke="#FF5A5E" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <text x="82" y="52" font-size="20" fill="#FBF3EC">LinkedIn</text>
+    </g>
+  
+</svg>

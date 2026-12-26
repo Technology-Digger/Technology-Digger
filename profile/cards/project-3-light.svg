@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="200" viewBox="0 0 630 200" role="img" aria-label="Delhi AQI Prediction">
+  <title>Delhi AQI Prediction</title>
+  <defs>
+    <style>
+      @font-face {
+        font-family: 'JetBrains Mono';
+        src: url(data:font/woff2;base64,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) format('woff2');
+        font-weight: 400;
+        font-style: normal;
+      }
+      text {
+        font-family: 'JetBrains Mono', monospace;
+      }
+      
+    .tag { animation: tagPop 12s ease-in-out infinite; }
+    @keyframes tagPop {
+      0%, 100% { opacity: 1; }
+      5% { opacity: 0.2; }
+      22%, 88% { opacity: 1; }
+      95% { opacity: 0.2; }
+    }
+  
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+          animation: none !important;
+          transition: none !important;
+        }
+      }
+    </style>
+  </defs>
+  
+    <rect x="1" y="1" width="628" height="198" rx="14" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
+    <rect x="32" y="28" width="14" height="14" rx="3" fill="#9A0B10"/>
+    <text x="56" y="41" font-size="18" fill="#1E0B0C">Delhi AQI Prediction</text>
+    <text x="32" y="84" font-size="14" fill="#7A5E5A">Predictive modeling pipeline forecasting Delhi air</text><text x="32" y="106" font-size="14" fill="#7A5E5A">quality from historical trends.</text>
+    <circle cx="39" cy="163" r="6" fill="#E1141A"/>
+    <text x="54" y="168" font-size="13" fill="#1E0B0C">Python</text>
+    
+      <g class="tag" style="animation-delay:0.40s">
+        <rect x="140" y="150" width="36" height="26" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+        <text x="158" y="168" font-size="12" fill="#1E0B0C" text-anchor="middle">ML</text>
+      </g>
+    
+      <g class="tag" style="animation-delay:0.50s">
+        <rect x="186" y="150" width="108" height="26" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+        <text x="240" y="168" font-size="12" fill="#1E0B0C" text-anchor="middle">Regression</text>
+      </g>
+    
+      <g class="tag" style="animation-delay:0.60s">
+        <rect x="304" y="150" width="126" height="26" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+        <text x="367" y="168" font-size="12" fill="#1E0B0C" text-anchor="middle">Scikit-Learn</text>
+      </g>
+    
+  
+</svg>

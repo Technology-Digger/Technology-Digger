@@ -1,0 +1,27 @@
+{
+  "name": "technology-digger",
+  "version": "1.0.0",
+  "description": "<h1 align=\"center\">\r Hi 👋, I'm Anish Chatterjee\r </h1>",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Technology-Digger/Technology-Digger.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Technology-Digger/Technology-Digger/issues"
+  },
+  "homepage": "https://github.com/Technology-Digger/Technology-Digger#readme",
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "6.0.0",
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}

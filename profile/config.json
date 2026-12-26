@@ -1,0 +1,106 @@
+{
+  "theme": "red",
+  "username": "Technology-Digger",
+  "name": "ANISH",
+  "role": "Machine Learning Enthusiast • Data Analyst • AI Explorer",
+  "location": "Cooch Behar, India",
+  "avatar": "profile/avatar.jpeg",
+  "about": [
+    {
+      "date": "today",
+      "message": "teaching neural nets to find patterns while I'm still figuring out my sleep schedule"
+    },
+    {
+      "date": "this week",
+      "message": "turning messy datasets into meaningful insights (and blaming missing values for everything)"
+    },
+    {
+      "date": "last month",
+      "message": "making machines smarter while trying to become smarter myself"
+    },
+    {
+      "date": "2024",
+      "message": "init: B.Tech CSE student, 5x hackathon finalist & ML intern @ Cognifyz"
+    }
+  ],
+  "stack": [
+    "Python",
+    "SQL",
+    "C",
+    "NumPy",
+    "Pandas",
+    "Scikit-Learn",
+    "Matplotlib",
+    "FastAPI",
+    "Flask",
+    "Git",
+    "GitHub",
+    "VS Code",
+    "Jupyter",
+    "Kaggle",
+    "MySQL"
+  ],
+  "projects": [
+    {
+      "name": "PaperLens",
+      "url": "https://github.com/Technology-Digger",
+      "description": "AI-powered research paper analysis tool that digests dense PDFs into clear takeaways.",
+      "language": "Python",
+      "tags": [
+        "ML",
+        "NLP",
+        "FastAPI"
+      ]
+    },
+    {
+      "name": "Data Decoder",
+      "url": "https://github.com/Technology-Digger",
+      "description": "Automated exploratory data analysis toolkit for turning messy datasets into insights.",
+      "language": "Python",
+      "tags": [
+        "EDA",
+        "Pandas",
+        "Data"
+      ]
+    },
+    {
+      "name": "Delhi AQI Prediction",
+      "url": "https://github.com/Technology-Digger",
+      "description": "Predictive modeling pipeline forecasting Delhi air quality from historical trends.",
+      "language": "Python",
+      "tags": [
+        "ML",
+        "Regression",
+        "Scikit-Learn"
+      ]
+    },
+    {
+      "name": "Plant Disease Detection",
+      "url": "https://github.com/Technology-Digger",
+      "description": "Computer vision model classifying plant leaf diseases for quick diagnostics.",
+      "language": "Python",
+      "tags": [
+        "Deep Learning",
+        "CV"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Technology-Digger"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/anish-chatterjee-221079374/"
+    },
+    {
+      "label": "Kaggle",
+      "url": "https://www.kaggle.com/technologydigger"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:your-email@example.com"
+    }
+  ]
+}
