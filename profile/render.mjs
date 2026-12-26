@@ -966,14 +966,22 @@ ${pictureTag('streak', 'Contribution Streak', '100%')}
 
 ${pictureTag('projects-heading', 'Featured Projects', '100%')}
 
-<a href="${config.projects[0].url}">${pictureTag('project-1', config.projects[0].name, '49%')}</a>
-<a href="${config.projects[1].url}">${pictureTag('project-2', config.projects[1].name, '49%')}</a>
+<a href="${config.projects[0].url}">
+${pictureTag('project-1', config.projects[0].name, '49%')}
+</a>
+<a href="${config.projects[1].url}">
+${pictureTag('project-2', config.projects[1].name, '49%')}
+</a>
 
-<a href="${config.projects[2].url}">${pictureTag('project-3', config.projects[2].name, '49%')}</a>
-<a href="${config.projects[3].url}">${pictureTag('project-4', config.projects[3].name, '49%')}</a>
+<a href="${config.projects[2].url}">
+${pictureTag('project-3', config.projects[2].name, '49%')}
+</a>
+<a href="${config.projects[3].url}">
+${pictureTag('project-4', config.projects[3].name, '49%')}
+</a>
 
 ${config.links
-      .map((l, i) => `<a href="${l.url}">${pictureTag(`link-${i + 1}`, l.label, '23%')}</a>`)
+      .map((l, i) => `<a href="${l.url}">\n${pictureTag(`link-${i + 1}`, l.label, '23%')}\n</a>`)
       .join('\n')}
 
 ${pictureTag('footer', 'Git Push Footer', '100%')}

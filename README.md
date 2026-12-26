@@ -41,48 +41,64 @@
   <img alt="Featured Projects" src="profile/cards/projects-heading-light.svg" width="100%" />
 </picture>
 
-<a href="https://github.com/Technology-Digger"><picture>
+<a href="https://github.com/Technology-Digger">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg" />
   <img alt="PaperLens" src="profile/cards/project-1-light.svg" width="49%" />
-</picture></a>
-<a href="https://github.com/Technology-Digger"><picture>
+</picture>
+</a>
+<a href="https://github.com/Technology-Digger">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg" />
   <img alt="Data Decoder" src="profile/cards/project-2-light.svg" width="49%" />
-</picture></a>
+</picture>
+</a>
 
-<a href="https://github.com/Technology-Digger"><picture>
+<a href="https://github.com/Technology-Digger">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg" />
   <img alt="Delhi AQI Prediction" src="profile/cards/project-3-light.svg" width="49%" />
-</picture></a>
-<a href="https://github.com/Technology-Digger"><picture>
+</picture>
+</a>
+<a href="https://github.com/Technology-Digger">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg" />
   <img alt="Plant Disease Detection" src="profile/cards/project-4-light.svg" width="49%" />
-</picture></a>
+</picture>
+</a>
 
-<a href="https://github.com/Technology-Digger"><picture>
+<a href="https://github.com/Technology-Digger">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg" />
   <img alt="GitHub" src="profile/cards/link-1-light.svg" width="23%" />
-</picture></a>
-<a href="https://www.linkedin.com/in/anish-chatterjee-221079374/"><picture>
+</picture>
+</a>
+<a href="https://www.linkedin.com/in/anish-chatterjee-221079374/">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg" />
   <img alt="LinkedIn" src="profile/cards/link-2-light.svg" width="23%" />
-</picture></a>
-<a href="https://www.kaggle.com/technologydigger"><picture>
+</picture>
+</a>
+<a href="https://www.kaggle.com/technologydigger">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg" />
   <img alt="Kaggle" src="profile/cards/link-3-light.svg" width="23%" />
-</picture></a>
-<a href="mailto:your-email@example.com"><picture>
+</picture>
+</a>
+<a href="mailto:your-email@example.com">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg" />
   <img alt="Email" src="profile/cards/link-4-light.svg" width="23%" />
-</picture></a>
+</picture>
+</a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg" />
